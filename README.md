@@ -4,6 +4,8 @@ This repository hosts the Manus glove teleoperation for ProHand hands. Powered
 by Manus. There is one product line per branch. `main` carries no code: pick
 the line that matches your hand and clone that branch.
 
+![ProHand Gen2 Power following a Manus glove](assets/manus-prohand-teleop.gif)
+
 | Product line | Branch | ProHand SDK | MANUS SDK | Status |
 |---|---|---|---|---|
 | ProHand Gen2 Power | `release/gen2` | 2.0.6.0 | 3.2.1 | current |
