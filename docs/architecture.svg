@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="412" viewBox="0 0 1000 412" role="img" aria-labelledby="title desc">
+  <title id="title">Manus teleoperation architecture</title>
+  <desc id="desc">MANUS gloves send data to the MANUS dongle. Manus Core on a Windows PC (remote mode) or the integrated mode gives the glove data to manus-bridge, which writes JSON lines. proception-hand-manus retargets the data, applies the joint limits and the speed limit in a 50 Hz loop, and sends the targets with prohand_sdk over ZMQ to prohand-headless-ipc-host, the driver. The driver sends the targets over USB to the ProHand.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0.5 L10,5 L0,9.5 z" fill="#7C8590"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14.5px; font-weight: 600; fill: #2B3038; text-anchor: middle; }
+      .sub { font-size: 12.5px; fill: #5E6670; text-anchor: middle; }
+      .label { font-size: 12px; fill: #5E6670; }
+      .legend { font-size: 12.5px; fill: #3E444C; }
+      .link { fill: none; stroke: #7C8590; stroke-width: 1.6; stroke-linejoin: round; marker-end: url(#arrow); }
+      .hardware { fill: #F2F2F0; stroke: #B4B4AC; stroke-width: 1.2; }
+      .manus { fill: #F7F0E1; stroke: #CDB78A; stroke-width: 1.2; }
+      .package { fill: #E6EEF6; stroke: #8CA7C3; stroke-width: 1.2; }
+      .sdk { fill: #E7F1EA; stroke: #91B39A; stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="412" fill="#FFFFFF"/>
+
+  <rect class="hardware" x="24" y="64" width="150" height="56" rx="10"/>
+  <text class="title" x="99" y="97">MANUS gloves</text>
+
+  <rect class="hardware" x="214" y="64" width="150" height="56" rx="10"/>
+  <text class="title" x="289" y="97">MANUS dongle</text>
+
+  <rect class="manus" x="420" y="20" width="200" height="60" rx="10"/>
+  <text class="title" x="520" y="46">Manus Core</text>
+  <text class="sub" x="520" y="65">remote, on Windows</text>
+
+  <rect class="package" x="680" y="56" width="296" height="72" rx="10"/>
+  <text class="title" x="828" y="87">manus-bridge</text>
+  <text class="sub" x="828" y="107">remote or integrated mode</text>
+
+  <path class="link" d="M174,92 H214"/>
+  <path class="link" d="M364,84 H392 V50 H420"/>
+  <path class="link" d="M620,50 H650 V82 H680"/>
+  <path class="link" d="M364,100 H392 V150 H662 V102 H680"/>
+  <text class="label" x="527" y="142" text-anchor="middle">integrated mode (no Manus Core)</text>
+
+  <path class="link" d="M828,128 V256"/>
+  <text class="label" x="840" y="196">JSON lines on stdout</text>
+
+  <rect class="package" x="680" y="256" width="296" height="84" rx="10"/>
+  <text class="title" x="828" y="284">proception-hand-manus</text>
+  <text class="sub" x="828" y="304">retarget, joint limits, speed limit</text>
+  <text class="sub" x="828" y="322">50 Hz loop</text>
+
+  <rect class="sdk" x="486" y="266" width="150" height="64" rx="10"/>
+  <text class="title" x="561" y="294">prohand_sdk</text>
+  <text class="sub" x="561" y="313">ProHand SDK</text>
+
+  <rect class="sdk" x="212" y="266" width="230" height="64" rx="10"/>
+  <text class="title" x="327" y="294">prohand-headless-ipc-host</text>
+  <text class="sub" x="327" y="313">driver, one for each hand</text>
+
+  <rect class="hardware" x="24" y="266" width="150" height="64" rx="10"/>
+  <text class="title" x="99" y="294">ProHand</text>
+  <text class="sub" x="99" y="313">Gen2 Power</text>
+
+  <path class="link" d="M680,298 H636"/>
+  <path class="link" d="M486,298 H442"/>
+  <text class="label" x="464" y="289" text-anchor="middle">ZMQ</text>
+  <path class="link" d="M212,298 H174"/>
+  <text class="label" x="193" y="289" text-anchor="middle">USB</text>
+
+  <rect class="hardware" x="24" y="378" width="14" height="14" rx="3"/>
+  <text class="legend" x="46" y="390">Hardware</text>
+  <rect class="manus" x="140" y="378" width="14" height="14" rx="3"/>
+  <text class="legend" x="162" y="390">MANUS software</text>
+  <rect class="package" x="290" y="378" width="14" height="14" rx="3"/>
+  <text class="legend" x="312" y="390">This package</text>
+  <rect class="sdk" x="420" y="378" width="14" height="14" rx="3"/>
+  <text class="legend" x="442" y="390">ProHand SDK release</text>
+</svg>

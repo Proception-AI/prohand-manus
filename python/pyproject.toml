@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proception-hand-manus"
+version = "2.0.0"
+description = "Teleoperate ProHand Gen2 Power hands with Manus gloves"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Proception Inc.", email = "support@proception.ai" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: Other/Proprietary License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+]
+dependencies = ["tomli>=2.0; python_version < '3.11'"]
+
+[project.scripts]
+proception-hand-manus = "proception_hand_manus.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/proception_hand_manus"]
+

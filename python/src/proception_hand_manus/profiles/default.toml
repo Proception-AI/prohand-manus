@@ -1,0 +1,56 @@
+# Manus glove to ProHand Gen2 Power mapping.
+# Each matrix: rows thumb, index, middle, ring, pinky; columns abd, mcp, pip, dip.
+# Per joint: radians(glove_deg + offset_deg) * calibration * direction.
+# The thumb DIP glove angle (with offset) is also multiplied by thumb_dip_gain.
+
+[left]
+offset_deg = [
+    [-13.5, -50.0, -50.0, 0.0],
+    [0.0, 0.0, 0.0, -30.0],
+    [10.0, 0.0, 0.0, 0.0],
+    [20.0, 0.0, 10.0, 0.0],
+    [40.0, 0.0, 10.0, 0.0],
+]
+calibration = [
+    [3.5, 1.8, 2.5, 2.5],
+    [1.0, 1.9, 2.9, 1.7],
+    [1.5, 1.0, 1.5, 1.2],
+    [1.0, 1.0, 1.5, 1.0],
+    [1.5, 1.0, 1.7, 1.7],
+]
+direction = [
+    [1, -1, -1, 1],
+    [1, 1, 1, 1],
+    [1, 1, 1, 1],
+    [-1, 1, 1, 1],
+    [1, 1, 1, 1],
+]
+thumb_dip_gain = 1.0
+finger_dip_gate_deg = 90.0
+pinky_dip_gate_deg = 55.0
+
+[right]
+offset_deg = [
+    [-13.5, -35.0, -35.0, 0.0],
+    [0.0, 0.0, 0.0, 0.0],
+    [10.0, 0.0, 0.0, 0.0],
+    [30.0, 0.0, 0.0, 15.0],
+    [55.0, 0.0, 0.0, 15.0],
+]
+calibration = [
+    [3.5, 1.5, 1.0, 2.5],
+    [1.0, 1.9, 2.5, 1.7],
+    [1.0, 1.9, 2.5, 1.7],
+    [1.0, 1.5, 1.9, 1.7],
+    [1.5, 1.3, 1.7, 1.7],
+]
+direction = [
+    [1, -1, -1, 1],
+    [1, 1, 1, 1],
+    [1, 1, 1, 1],
+    [1, 1, 1, 1],
+    [1, 1, 1, 1],
+]
+thumb_dip_gain = 0.5
+finger_dip_gate_deg = 90.0
+pinky_dip_gate_deg = 55.0
