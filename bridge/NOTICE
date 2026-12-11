@@ -1,0 +1,13 @@
+Powered by Manus.
+
+This software does not contain the Manus SDK or any source code from Manus.
+manus-bridge is Proception code. It uses the Manus SDK through its API (the
+header ManusSDK.h and the library libManusSDK.so).
+
+The Manus SDK is the property of Manus Technology Group B.V. You get it from
+Manus, under the Manus Software License Agreement. You need your own Manus
+license to use it. See "Install" in README.md for the Manus SDK version that
+this software is built and tested with.
+
+The release does not include the Manus SDK library. THIRD_PARTY_NOTICES.md
+lists the other components that the bridge uses.

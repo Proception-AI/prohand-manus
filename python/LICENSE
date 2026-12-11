@@ -1,0 +1,89 @@
+Proception Software License
+
+Copyright (c) 2026 Proception Inc.
+All rights reserved.
+Website: https://proception.ai
+
+================================================================================
+GRANT OF LICENSE
+================================================================================
+
+Subject to the terms and conditions of this license, Proception Inc. grants
+you a limited, non-exclusive, non-transferable, revocable license to use this
+software solely to operate ProHand robotic hardware manufactured by
+Proception Inc.
+
+================================================================================
+RESTRICTIONS
+================================================================================
+
+You may NOT:
+- Redistribute, sublicense, or transfer this software to any third party
+- Reverse engineer, decompile, or disassemble the binaries of this software
+- Use this software with hardware not manufactured by Proception Inc.
+- Remove or alter any copyright, trademark, or other proprietary notices,
+  including the "Powered by Manus" attribution
+- Use this software to develop competing robotic hand products
+
+================================================================================
+HARDWARE REQUIREMENT
+================================================================================
+
+This software requires valid ProHand hardware. Use of the software without
+authorized hardware is prohibited.
+
+================================================================================
+THIRD-PARTY SOFTWARE
+================================================================================
+
+This software uses third-party components. Each one is licensed to you under
+its own license, not under this license. THIRD_PARTY_NOTICES.md lists them.
+
+This software does not contain the Manus SDK or any source code from Manus.
+The glove bridge uses the Manus SDK library (libManusSDK.so), which you get
+from Manus Technology Group B.V. The Manus Software License Agreement governs
+it, not this license (see bridge/NOTICE). You need your own Manus license to
+use Manus gloves and the Manus SDK. This license grants no rights to Manus
+software.
+
+================================================================================
+TERMINATION
+================================================================================
+
+This license is effective until terminated. Your rights under this license
+will terminate automatically without notice if you fail to comply with any
+term of this license. Upon termination, you must cease all use of the
+software and destroy all copies.
+
+================================================================================
+DISCLAIMER OF WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS
+OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+
+================================================================================
+LIMITATION OF LIABILITY
+================================================================================
+
+IN NO EVENT SHALL PROCEPTION INC. BE LIABLE FOR ANY SPECIAL, INCIDENTAL,
+INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION,
+DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS
+INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR
+INABILITY TO USE THIS SOFTWARE.
+
+================================================================================
+GOVERNING LAW
+================================================================================
+
+This license shall be governed by the laws of the jurisdiction in which
+Proception Inc. is incorporated, without regard to conflicts of law principles.
+
+================================================================================
+CONTACT
+================================================================================
+
+For licensing inquiries or support:
+Email: support@proception.ai
+Website: https://proception.ai

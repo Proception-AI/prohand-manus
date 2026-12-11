@@ -1,0 +1,63 @@
+ProHand Gen2 Power Manus teleoperation Release
+═══════════════════════════════════════════════════════════════════
+
+Release date: 2026-12-08
+
+Versions:
+  Package:     2.0.0.0
+  ProHand SDK: 2.0.6.0 or later
+  MANUS SDK:   3.2.1 (not included: install.sh takes MANUS_Core_3.2.1_SDK_Linux.tar.gz; see "Install" in README.md)
+  Line:        gen2 (branch release/gen2, tag gen2/2.0.0.0)
+
+═══════════════════════════════════════════════════════════════════
+
+SHA256 checksums:
+
+fd49524546605e47d0f7d3709818de4463c2c0052ab981e892479e8d3966aa29  .gitignore
+17c1b95c08909b447782ce4e0af1f5f57a9ba47f0d9ec1d531a35f46d5829647  CHANGELOG.md
+a799fbe3c472c6164faeb958fa8421060358551f6e584ab4d6e5267820046a6d  CONTRIBUTING.md
+ab527dab68d95a265969dc1343bf9e9a94d31efdcc4d798cd83def69aa281f9c  INDEX.md
+8ae3b4e713cc825b97988a04d4b83128bfb196e08f57be252d90ad525703ac77  LICENSE
+4236969af3837df1cd9f91cba5bef271ab5db4e7838fa2ef35bad1405f5e4575  README.md
+a8135276ca940f7c278729fd4328485d1356cf879e1fb5f70a27003e92e4908b  SECURITY.md
+4ad962fe20f04da4e575f7f2cfe82c7d9cd7c87c85cf4bc28b83b1760139f395  THIRD_PARTY_NOTICES.md
+e6b7c00cd305702862baae78bf721e7134264648451bbfafab45bc56b2eda6b4  bridge/CMakeLists.txt
+78ecbdae62a712e5d56f85202c481ce6e892553fc168fddd46dae66048dcb9ef  bridge/LICENSE
+906e02bc34b516f8e70fce8bfd0cbc80b80a0e697d5999cf43ef1612cf831446  bridge/NOTICE
+ed064ceb91db56689ea3b4b59ba5dcba01b763a17496ba39f4327ad6fd5802bb  bridge/README.md
+9fc0c955f09651be4176e6e07ced8f04c93bc6514f95007c696c66c10a6e0b37  bridge/linux-arm64/PLATFORM
+61cf112317d2ac53dd7eff9d9f9570873467f7c70757ea6824895319995ae984  bridge/linux-arm64/README.md
+9c1d2c9c290ad9f47ac70d44d96f2b2014e9aa900c986d77a8872a5b5bdaf9b8  bridge/linux-arm64/VERSION
+7a075127b37d8d58419a6f8e14217a87a253648267b72a5e775f9c84f80fb22e  bridge/linux-arm64/bin/manus-bridge
+1e4458c2577260c0e0cd681f89473d7b612152d67a70f59e593247947f65e695  bridge/linux-arm64/manus-sdk.env
+87938196dec73b1222c5b44412529e7f25528a195951191d67455f6a396347b6  bridge/linux-x64/PLATFORM
+61cf112317d2ac53dd7eff9d9f9570873467f7c70757ea6824895319995ae984  bridge/linux-x64/README.md
+9c1d2c9c290ad9f47ac70d44d96f2b2014e9aa900c986d77a8872a5b5bdaf9b8  bridge/linux-x64/VERSION
+6aa66b5a44f1dfafc095186ba88d4533308a425223debf668ac1363d8fd7c70c  bridge/linux-x64/bin/manus-bridge
+0ce299e1a597bc5a0bc5976e205d366caa496721990b82b77c2ee3e8455673c7  bridge/linux-x64/manus-sdk.env
+ca9e838970946a93fe29693b8fa99f7cf34f8beb94180a32691fc213c3a1dff4  bridge/src/main.cpp
+89db885441bf509856381dd877ac5f7adc7108c6f46e32ac61f5e685aed322df  docs/API.md
+09efa6285c1a1d1f5d415441388e4cf531aff7a4c88f68850ce463d9cd427f0b  docs/EXAMPLES.md
+bed6faf713530eeab1ede1b3f459219a6e18f4534e49c43db7d2d2f23c76a308  docs/LICENSE
+51db0ea05f05fdc7bf58a2fae29be68e1894323162608ec7e5cea935004c822d  docs/PROFILE.md
+c0c744285be98b4185afcadcb4afc0b1b921090876d4b1a64d4e435546246869  docs/USAGE.md
+5cffd581f9c44fd147c6efb16e8ea1fe73a18d212bd330b8b7bab6ab7e079aaa  docs/architecture.svg
+0c22ed470a9a2a80fe30dc0087db27b88beb6720e223edca574853e3023dffe1  examples/LICENSE
+0c507a72858885a27eaafd231f6ce8a46cc06fed2e6043c3d398462d0d276292  examples/README.md
+c13a04f4d5512ee839950bb39c0dae7648a75102585abb79b015e442ac2c4492  examples/teleop_one_hand.py
+3b1e48d1f912f45fad0ec805fe77d2a87291d0ff96f1f02a73b2104aa028d5ef  install.sh
+15e8a1cc2e77a9a959755131191610201c3c741ac347f441224659e6c8236ee1  justfile
+78ecbdae62a712e5d56f85202c481ce6e892553fc168fddd46dae66048dcb9ef  python/LICENSE
+55d78c8e61946f07e1ba0196833d19747c694d41dcdd1e66201cfffae9fe2d9b  python/README.md
+87feba302f06ea32f83193957b708c5b60c73d630dad4a6ff7baff70e49671f6  python/proception_hand_manus-2.0.0-py3-none-any.whl
+45bda2207e7729849a8d0bf4c6b6146ff6039a777b7075b57b61718670e42233  python/pyproject.toml
+e2258ea9c0546dd57e57e4b53ed402893401f88a64c1855a426caee006c8a1bc  python/src/proception_hand_manus/__init__.py
+5cdf366df66e1a25246dc49eb9e5372c1a4d4a2ddbe1691704ba8545815f535e  python/src/proception_hand_manus/calibration.py
+a6fce3350d75f7a4534085e96c4f2238017e84a90cb15835bf4759e879213107  python/src/proception_hand_manus/cli.py
+cd61cf523a4182a6053c8062930b4b38745e14527458b5c4f6948054676101c2  python/src/proception_hand_manus/glove.py
+25341094a6419870b82c9784c30844347879ad662613638da913f7a7aab20f93  python/src/proception_hand_manus/hand.py
+b0297f10b65bb005854ab70ca5b179607628c0d11f71da1861f258ec855da33d  python/src/proception_hand_manus/joints.py
+c97facdb4b67958127214010ecd78e5858a1a24e142ee1b70028ac3e2b0b14e3  python/src/proception_hand_manus/limits.py
+cea60d204398b047bcc9df57a635639e818f4703e436f5ce7998e564a9304607  python/src/proception_hand_manus/profiles/default.toml
+0d44ab14d79a290a3abb987904c6af727a5197adc680f2bb9b64405026476e5c  python/src/proception_hand_manus/retarget.py
+ad3c1c3b0dd116b93bc161f0b1b23a265d896b32602497d53abcd972fc243b9b  python/src/proception_hand_manus/session.py

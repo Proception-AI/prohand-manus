@@ -1,0 +1,8 @@
+.venv/
+bridge/*/lib/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+my_profile.toml
